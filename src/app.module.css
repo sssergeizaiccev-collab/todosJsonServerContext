@@ -1,0 +1,74 @@
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Arial;
+  background: #f6f7fb;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.title {
+  text-align: center;
+}
+
+.addBlock {
+  display: flex;
+  gap: 10px;
+}
+
+.input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.addButton {
+  background: #6c63ff;
+  color: white;
+}
+
+.todo {
+  background: white;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.searchBlock {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 10px;
+}
+
+.sortButton {
+  background: #26a69a;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.sortButtonActive {
+  background: #00796b;
+}
+
+.deleteButton {
+  background: #ef5350;
+  color: white;
+}
